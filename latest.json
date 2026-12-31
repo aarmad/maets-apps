@@ -1,0 +1,10 @@
+{
+ "version": "0.9.1",
+ "pub_date": "2026-12-31T22:43:30.188Z",
+ "platforms": {
+  "windows-x86_64": {
+   "url": "https://raw.githubusercontent.com/aarmad/maets-apps/main/MaetS-PC-0.9.1.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUVdycWlnd0N4dzVwMkw2cHlkZG5VUklqc3RydVBTMDIzRHJsd1l0Uml3QVhaL1BWRERFL3pIdWN0RnJIN1ZyWWhHc0lRcTF6TE9LVGlFUW1SMDN2MS95UzZySGkxOHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2OTA0CWZpbGU6TWFldFNfMC45LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4xCjJBMjdmN3ZrOTdMVHpIRmV0d2tvbFV5Zm5nQXoyMThReVVDT2ZVai93ZFVXTEcxVHJqYVNNemI4ZnVSc1VyMlNmVEZ4NXQ2cXlBeHFtUEJPQ3plUENBPT0K"
+  }
+ }
+}

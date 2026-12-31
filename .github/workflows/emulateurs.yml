@@ -1,0 +1,27 @@
+# Relit chaque jour la liste des émulateurs, et ne garde qu'une liste qui a changé.
+name: Nouveaux émulateurs
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  # Après chaque publication aussi : elle remplace tout l'historique, un filtre par fichier n'y verrait rien.
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: emulateurs
+jobs:
+  suivre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node suivre.mjs
+      - name: Garder la nouvelle liste
+        run: |
+          git diff --quiet -- emulateurs.json && exit 0
+          git -c user.name="$(git log -1 --format=%an)" -c user.email="$(git log -1 --format=%ae)" commit -q -m "Émulateurs du $(date -u +%F)" -- emulateurs.json
+          git push -q
